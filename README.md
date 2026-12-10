@@ -14,10 +14,8 @@
 
 ## 下载和使用
 
-| 文件 | 我放进去的内容 |
+| 文件 | 我整理的内容 |
 | --- | --- |
 | [Windows x64 安装包](https://github.com/redokeillo/CUPT-12/releases/download/2026-12-10/CUPT-12-Setup.exe) | 我把控制软件、四个实验样例和 ST-LINK V2 的 WinUSB 驱动一起打包了。下载后双击安装。 |
 | [V3 STEP 模型](https://github.com/redokeillo/CUPT-12/releases/download/2026-12-10/CUPT-12-V3-STEP.zip) | 我整理了 B 配置的总装、单独导出的零件，以及后来做的折叠电控架和左右防扭撑。 |
-| [采购资料](https://github.com/redokeillo/CUPT-12/releases/download/2026-12-10/CUPT-12-Procurement.zip) | 我把整机采购核对表、STM32 单轴电控采购单和 V3 装配明细放在一起。解压后用浏览器打开 HTML。 |
-
-我把这三份文件集中放在了 [项目发布页](https://github.com/redokeillo/CUPT-12/releases/tag/2026-12-10)，转发这一个链接就可以。
+| [采购资料](https://github.com/redokeillo/CUPT-12/releases/download/2026-12-10/CUPT-12-Procurement.zip) | 我整理了 STM32 单轴电控的采购规格和 V3 的装配用量。解压后用浏览器打开 HTML。 |
